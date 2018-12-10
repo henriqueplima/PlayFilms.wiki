@@ -1,5 +1,5 @@
 # Instalação
-Xcode 10
+Xcode 10``
 Pod install para baixar as dependências
 ***
 
